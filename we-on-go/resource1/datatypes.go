@@ -14,6 +14,6 @@ func main(){
 
 
 	// declaring a variable in Go: var <variable_name> <datatype> = <value>
-	var x string = "hello world"
+	var x string = "hello world" // if x is uninitialized - defaults to empty string
 	fmt.Println(x)
 }
